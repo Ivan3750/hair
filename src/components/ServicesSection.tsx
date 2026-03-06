@@ -55,9 +55,9 @@ const ServicesSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="group p-8 bg-card rounded-2xl border border-border hover:shadow-lg transition-all duration-500"
+              className="group p-8 bg-card rounded-2xl border border-border  "
             >
-              <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300">
+              <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center mb-6 transition-colors duration-300">
                 <service.icon size={22} />
               </div>
               <h3 className="font-display text-2xl font-medium text-foreground mb-3">
